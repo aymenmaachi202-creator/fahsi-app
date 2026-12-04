@@ -1,0 +1,9 @@
+{
+  "appId": "com.fahsi.app",
+  "appName": "فحصي",
+  "webDir": "www",
+  "backgroundColor": "#06050b",
+  "android": {
+    "allowMixedContent": false
+  }
+}
